@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6s0036/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 文殊師利菩薩無相十禮
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2844.xml
+    old_id: T85n2844
+hash: sha256:311529608da9c3734466d4d8127bde0700ceb22f1492c3454d26206e464f3096
