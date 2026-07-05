@@ -17,9 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6s0036_000.yaml, hash: 'sha256:311529608da9c3734466d4d8127bde0700ceb22f1492c3454d26206e464f3096'}
-  - {seq: 1, filename: KR6s0036_001.yaml, hash: 'sha256:a7e056eb076813691585af2d5984575c63588be43ee6e87db6202f6c5ed018a7'}
+  - {seq: 1, filename: KR6s0036_001.yaml, hash: 'sha256:aa39396c7b6eb88bbf58f44c5391e6b603fda079e52e42c9977cbbfde47bcfbe'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6s0036_001.markers.yaml, hash: 'sha256:3021ee20f359557d1bbe9853e3436c0abac68335db50730e21baa608eba0158a'}
+  - {seq: 0, role: markers, filename: assets/KR6s0036_000.markers.yaml, hash: 'sha256:f1d9c940c3295757c56a62ec5a18d3ee3b7d87049ff16f8b9445e1679ee956bd'}
+  - {seq: 1, role: markers, filename: assets/KR6s0036_001.markers.yaml, hash: 'sha256:17c48208eeb34baaa25a5587276ec424068623512a65f801c84d3d8238c71bdb'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,9 +32,6 @@ table_of_contents:
   label: 文殊師利菩薩無相十禮
   type: juan
   level: 1
-hash: sha256:fae44405c66670c4c6fc7339373c1eaf4451c2b7e661525e82d139d447230102
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:82985d930a9d4474d94657bd7b921f5e08be64625e8c1d7f760229278154631c
 editions:
 - short: T
