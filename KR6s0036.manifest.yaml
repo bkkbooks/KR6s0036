@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6s0036/v1
 canonical_location: https://kanripo.org/bkk/KR6s0036/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 文殊師利菩薩無相十禮
   identifiers:
@@ -17,10 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6s0036_000.yaml, hash: 'sha256:311529608da9c3734466d4d8127bde0700ceb22f1492c3454d26206e464f3096'}
-  - {seq: 1, filename: KR6s0036_001.yaml, hash: 'sha256:aa39396c7b6eb88bbf58f44c5391e6b603fda079e52e42c9977cbbfde47bcfbe'}
+  - {seq: 1, filename: KR6s0036_001.yaml, hash: 'sha256:b72482ad89de036dd7a1351cd3176fbfafcb986519acf333a60ae5ddf5719db6'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6s0036_000.markers.yaml, hash: 'sha256:f1d9c940c3295757c56a62ec5a18d3ee3b7d87049ff16f8b9445e1679ee956bd'}
-  - {seq: 1, role: markers, filename: assets/KR6s0036_001.markers.yaml, hash: 'sha256:17c48208eeb34baaa25a5587276ec424068623512a65f801c84d3d8238c71bdb'}
+  - {seq: 1, role: markers, filename: assets/KR6s0036_001.markers.yaml, hash: 'sha256:b6146b2a23da72b150e356e46ab43c3d5d1c02ded2d216932e9274c84b02488a'}
 table_of_contents:
 - ref:
     seq: 1
@@ -32,6 +32,9 @@ table_of_contents:
   label: 文殊師利菩薩無相十禮
   type: juan
   level: 1
-hash: sha256:82985d930a9d4474d94657bd7b921f5e08be64625e8c1d7f760229278154631c
+hash: sha256:9642c61779ec46b9eb097fa60a87c5aa29b2594209cca6d5539ec0fcdab916a5
 editions:
 - short: T
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
